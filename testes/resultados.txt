@@ -1,0 +1,56 @@
+﻿=== T1 (testes\valido1.txt) ===
+--- C++ ---
+testes\valido1.txt: 3 linhas, 8 palavras, 48 caracteres
+TOTAL: 3 linhas, 8 palavras, 48 caracteres
+--- Java ---
+testes\valido1.txt: 3 linhas, 8 palavras, 48 caracteres
+TOTAL: 3 linhas, 8 palavras, 48 caracteres
+
+=== T2 (testes\valido1.txt testes\valido2.txt testes\valido3.txt) ===
+--- C++ ---
+testes\valido1.txt: 3 linhas, 8 palavras, 48 caracteres
+testes\valido2.txt: 4 linhas, 14 palavras, 77 caracteres
+testes\valido3.txt: 2 linhas, 10 palavras, 56 caracteres
+TOTAL: 9 linhas, 32 palavras, 181 caracteres
+--- Java ---
+testes\valido1.txt: 3 linhas, 8 palavras, 48 caracteres
+testes\valido2.txt: 4 linhas, 14 palavras, 77 caracteres
+testes\valido3.txt: 2 linhas, 10 palavras, 56 caracteres
+TOTAL: 9 linhas, 32 palavras, 181 caracteres
+
+=== T3 (testes\inexistente.txt) ===
+--- C++ ---
+ERRO: nao foi possivel abrir: testes\inexistente.txt
+TOTAL: 0 linhas, 0 palavras, 0 caracteres
+--- Java ---
+ERRO: testes\inexistente.txt (NoSuchFileException: testes\inexistente.txt)
+TOTAL: 0 linhas, 0 palavras, 0 caracteres
+
+=== T4 (testes\com_erro.txt) ===
+--- C++ ---
+ERRO: #ERRO# encontrado em testes\com_erro.txt
+TOTAL: 0 linhas, 0 palavras, 0 caracteres
+--- Java ---
+ERRO: testes\com_erro.txt (IOException: #ERRO# encontrado em testes\com_erro.txt)
+TOTAL: 0 linhas, 0 palavras, 0 caracteres
+
+=== T5 (testes\valido1.txt testes\com_erro.txt testes\valido2.txt) ===
+--- C++ ---
+testes\valido1.txt: 3 linhas, 8 palavras, 48 caracteres
+ERRO: #ERRO# encontrado em testes\com_erro.txt
+testes\valido2.txt: 4 linhas, 14 palavras, 77 caracteres
+TOTAL: 7 linhas, 22 palavras, 125 caracteres
+--- Java ---
+testes\valido1.txt: 3 linhas, 8 palavras, 48 caracteres
+ERRO: testes\com_erro.txt (IOException: #ERRO# encontrado em testes\com_erro.txt)
+testes\valido2.txt: 4 linhas, 14 palavras, 77 caracteres
+TOTAL: 7 linhas, 22 palavras, 125 caracteres
+
+=== T6 (testes\vazio.txt) ===
+--- C++ ---
+testes\vazio.txt: 0 linhas, 0 palavras, 0 caracteres
+TOTAL: 0 linhas, 0 palavras, 0 caracteres
+--- Java ---
+testes\vazio.txt: 0 linhas, 0 palavras, 0 caracteres
+TOTAL: 0 linhas, 0 palavras, 0 caracteres
+

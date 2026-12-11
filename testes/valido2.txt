@@ -1,0 +1,4 @@
+a ordem das palavras importa
+destrutores rodam ao sair do escopo
+
+fim do arquivo

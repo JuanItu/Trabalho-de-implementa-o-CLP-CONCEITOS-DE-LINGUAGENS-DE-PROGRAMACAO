@@ -1,0 +1,2 @@
+RAII liga recurso a objeto
+try com recursos fecha sozinho
