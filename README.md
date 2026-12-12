@@ -2,7 +2,7 @@
 
 Trabalho de Conceitos de Linguagens de Programação (UFPel).
 
-Integrantes: NOME 1, NOME 2, NOME 3, NOME 4
+Integrantes: Jean Barros Correa, Juan Ignacio Iturralde Pereira
 
 ## Descrição
 
